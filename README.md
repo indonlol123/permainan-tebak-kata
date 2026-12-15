@@ -72,3 +72,7 @@ Terima kasih sudah bermain! Skor akhirmu: 65
 ## Lisensi
 
 MIT — bebas dipakai, diubah, dan dibagikan.
+
+## Versi Android
+
+Tebak Kata juga tersedia sebagai aplikasi Android. Unduh APK dari [GitHub Releases](https://github.com/indonlol123/permainan-tebak-kata/releases/latest), lalu pasang berkas `permainan-tebak-kata-v1.0.0.apk`. Kode sumber Android dan cara build ulang ada di folder [`android/`](android/).
